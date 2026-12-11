@@ -13,9 +13,9 @@ updates:
     open-pull-requests-limit: 1
     labels: [dependencies]
     ignore:
-      - dependency-name: "*"
+      - dependency-name: '*'
         update-types: [version-update:semver-major]
     groups:
       npm:
-        patterns: ["*"]
+        patterns: ['*']
         update-types: [minor, patch]
